@@ -1,0 +1,92 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06070A"/>
+      <stop offset=".45" stop-color="#141820"/>
+      <stop offset="1" stop-color="#3A0B12"/>
+    </linearGradient>
+    <radialGradient id="redGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1160 170) rotate(124) scale(780 520)">
+      <stop stop-color="#E21D2F" stop-opacity=".55"/>
+      <stop offset=".58" stop-color="#E21D2F" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#E21D2F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="steelGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 520) rotate(21) scale(620 460)">
+      <stop stop-color="#5D6877" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#5D6877" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="88" height="88" patternUnits="userSpaceOnUse">
+      <path d="M88 0H0V88" stroke="#FFFFFF" stroke-opacity=".045"/>
+      <path d="M44 0V88M0 44H88" stroke="#E21D2F" stroke-opacity=".035"/>
+    </pattern>
+    <linearGradient id="panel" x1="820" y1="550" x2="1130" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#303746"/>
+      <stop offset="1" stop-color="#111318"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="34" stdDeviation="28" flood-color="#000000" flood-opacity=".42"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#redGlow)"/>
+  <rect width="1600" height="1000" fill="url(#steelGlow)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+
+  <path d="M0 715H1600V1000H0V715Z" fill="#050609" fill-opacity=".72"/>
+  <path d="M0 860C250 810 455 792 690 810C935 829 1126 904 1600 825V1000H0V860Z" fill="#0A0B0F"/>
+
+  <g opacity=".72">
+    <rect x="78" y="494" width="122" height="235" rx="4" fill="#080A0F"/>
+    <rect x="240" y="430" width="178" height="310" rx="4" fill="#090B10"/>
+    <rect x="1240" y="476" width="150" height="272" rx="4" fill="#090B10"/>
+    <rect x="1435" y="398" width="115" height="350" rx="4" fill="#080A0F"/>
+    <g fill="#E21D2F" opacity=".25">
+      <rect x="112" y="536" width="12" height="26"/>
+      <rect x="154" y="598" width="12" height="26"/>
+      <rect x="275" y="484" width="12" height="26"/>
+      <rect x="326" y="565" width="12" height="26"/>
+      <rect x="1278" y="540" width="12" height="26"/>
+      <rect x="1330" y="624" width="12" height="26"/>
+      <rect x="1470" y="465" width="12" height="26"/>
+      <rect x="1512" y="548" width="12" height="26"/>
+    </g>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M755 218H787V760H755V218Z" fill="#0E1015"/>
+    <path d="M620 201H1132V224H620V201Z" fill="#11141A"/>
+    <path d="M620 200L775 132L1132 201" stroke="#E21D2F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M1070 224V383" stroke="#E21D2F" stroke-width="4" stroke-linecap="round"/>
+    <rect x="1045" y="382" width="56" height="43" rx="4" fill="#101218"/>
+    <path d="M755 260L787 302M787 260L755 302M755 330L787 372M787 330L755 372M755 400L787 442M787 400L755 442M755 470L787 512M787 470L755 512M755 540L787 582M787 540L755 582" stroke="#E21D2F" stroke-width="4" stroke-opacity=".7"/>
+  </g>
+
+  <g opacity=".68">
+    <path d="M170 460V785M245 460V785M320 460V785M395 460V785M470 460V785M545 460V785" stroke="#CFD5DF" stroke-width="5" stroke-opacity=".42"/>
+    <path d="M140 490H585M140 560H585M140 630H585M140 700H585M140 770H585" stroke="#CFD5DF" stroke-width="5" stroke-opacity=".35"/>
+    <path d="M140 490L245 560L140 630L245 700L140 770M245 490L350 560L245 630L350 700L245 770M350 490L455 560L350 630L455 700L350 770M455 490L585 560L455 630L585 700L455 770" stroke="#E21D2F" stroke-width="4" stroke-opacity=".48"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M840 558L1182 625L1115 858L742 780L840 558Z" fill="#0B0D12"/>
+    <path d="M872 595L1136 647L1092 800L808 741L872 595Z" fill="url(#panel)" stroke="#606B7A" stroke-opacity=".3"/>
+    <path d="M905 643L1065 675M889 695L1090 736M873 748L1010 776" stroke="#DCE3EE" stroke-width="5" stroke-opacity=".35" stroke-linecap="round"/>
+    <path d="M858 628H928M840 680H918M822 733H890" stroke="#E21D2F" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="1052" cy="695" r="45" fill="#E21D2F" fill-opacity=".18" stroke="#E21D2F" stroke-opacity=".7"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <circle cx="640" cy="535" r="52" fill="#07080C"/>
+    <path d="M582 520L706 502L736 525L585 545Z" fill="#E21D2F"/>
+    <rect x="610" y="593" width="92" height="136" rx="28" fill="#07080C"/>
+    <path d="M562 728H726L788 900H494L562 728Z" fill="#07080C"/>
+    <path d="M696 648L825 735" stroke="#07080C" stroke-width="35" stroke-linecap="round"/>
+    <path d="M582 646L468 750" stroke="#07080C" stroke-width="31" stroke-linecap="round"/>
+    <circle cx="652" cy="528" r="9" fill="#E21D2F" fill-opacity=".75"/>
+  </g>
+
+  <g opacity=".6">
+    <path d="M0 884C310 812 529 791 782 816C1020 839 1240 912 1600 838" stroke="#E21D2F" stroke-width="5"/>
+    <path d="M0 920C385 870 622 858 865 882C1098 905 1296 945 1600 900" stroke="#E21D2F" stroke-width="3" stroke-opacity=".6"/>
+  </g>
+</svg>
